@@ -1,0 +1,20 @@
+# Host build output
+build/
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+
+# STM32CubeIDE / Eclipse
+.metadata/
+Debug/
+Release/
+.settings/
+*.launch
+
+# Editors / OS
+.vscode/
+.idea/
+*~
+.DS_Store
